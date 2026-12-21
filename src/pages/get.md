@@ -9,20 +9,11 @@ there's different ways to get a magazine copy, depending on whether you're a tee
 
 ### for teenagers
 
-> **if you submitted a project to magazine:**
->
-> you might receive one for free, or be able to get one at a discount! details aren't confirmed yet, so wait a little longer :)
+you can get a free copy from [explorables](https://explorables.hackclub.com/)! it's an event by hack club for you to build an interactive website that explains something you're passionate about, and earn prizes _(like this magazine, a Raspberry Pi mini-computer, a drawing tablet, and more!)_ 🥳
 
-you can get a free copy through [explorables](https://explorables.hackclub.com/)! build an interactive website that explains anything. it must:
+[explorables.hackclub.com/prizes](https://explorables.hackclub.com/prizes)
 
-- run in a browser with nothing to install or log in to (no Scratch or notebooks)
-- be public online and stay up (no videos, screenshots, localhost or Drive links)
-- be interactive: drag, click, try things
-- have about 5 minutes of engaging content per person on your team
-- be made after Dec 7, 2026 (or be a big update to an older project)
-- be hosted somewhere fast, like GitHub Pages, Vercel or Netlify (not Render or Streamlit)
-
-it's also available from some other events too!
+it's also available from some other Hack Club events too!
 
 ### for adults
 
@@ -30,10 +21,18 @@ you can buy a physical copy and we'll mail it straight to you! it costs **$12.81
 
 [forms.hackclub.com/magazine-shop](https://forms.hackclub.com/magazine-shop)
 
-### organizing an event?
+---
 
-if you're organizing an event featuring hack club in any form, you can get a copy for free at [merch.hackclub.com](https://merch.hackclub.com/)!
+#### teachers + event organisers
 
-### mini magazine
+if you're a teacher, or organizing an event/hackathon featuring hack club, you can request as many copies as you need! it's **completely free** within the USA, or **around ~$11 USD for shipping** if you're outside the USA.
 
-there's also a mini version of the magazine, which is available for any use at [merch.hackclub.com](https://merch.hackclub.com/).
+[merch.hackclub.com](https://merch.hackclub.com)
+
+choose _'I'm a teacher'_ or _'I'm running a hackathon or exhibiting at an event'_, then find the magazine section. there's lots of other stickers, postcards and other merch available too.
+
+#### mini magazine
+
+there's also a mini version of the magazine, which is available for students, teachers and event organisers. as before, it's **completely free** within the USA, or **around ~$11 USD for shipping** if you're outside the USA.
+
+[merch.hackclub.com/items/1-hack-club-mini-magazine-2025](https://merch.hackclub.com/items/1-hack-club-mini-magazine-2025)
